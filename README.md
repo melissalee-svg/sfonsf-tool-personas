@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/29342715/README.md)
 # Persona Documentation
 
 Detailed documentation for each of the 13 capacity planning personas.
